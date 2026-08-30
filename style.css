@@ -1,0 +1,12 @@
+nav {
+    background-color: #eddada;
+    color: black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+li {
+    display: inline;
+    margin-right: 20px;
+}
